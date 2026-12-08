@@ -1,8 +1,8 @@
 # Taller 2: Análisis Estacional y Predicción de Alta Demanda
 
 **Integrantes:**
-* Pedro Segovia — RUT 21672694-4 — C2
-* Aurelie Lorena Saliou — RUT ficticio 40017078-9 — C2
+* Pedro Segovia — C2
+* Aurelie Lorena Saliou — C2
 
 ---
 
